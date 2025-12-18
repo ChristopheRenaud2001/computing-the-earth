@@ -1,0 +1,13 @@
+$colors: (
+  brand-background: #f0ead6,
+  brand-dark: #222222,
+  brand-green: #72b000,
+  brand-lightgreen: #bbf848,
+  brand-brown: #8e591c,
+);
+
+:root {
+  @each $name, $color in $colors {
+    --colors-#{$name}: #{$color};
+  }
+}
